@@ -1,74 +1,246 @@
-<header>
+# Markdown Examples and Features
 
-<!--
-  <<< Author notes: Course header >>>
-  Include a 1280×640 image, course title in sentence case, and a concise description in emphasis.
-  In your repository settings: enable template repository, add your 1280×640 social image, auto delete head branches.
-  Add your open source license, GitHub uses MIT license.
--->
+This README demonstrates various markdown capabilities available in modern markdown processors.
 
-# Introduction to GitHub
+## Table of Contents
 
-_Get started using GitHub in less than an hour._
+- [Headers](#headers)
+- [Text Formatting](#text-formatting)
+- [Lists](#lists)
+- [Links and Images](#links-and-images)
+- [Code Blocks](#code-blocks)
+- [Tables](#tables)
+- [Blockquotes](#blockquotes)
+- [Horizontal Rules](#horizontal-rules)
+- [Task Lists](#task-lists)
+- [Emoji](#emoji)
+- [Footnotes](#footnotes)
 
-</header>
+## Headers
 
-<!--
-  <<< Author notes: Course start >>>
-  Include start button, a note about Actions minutes,
-  and tell the learner why they should take the course.
--->
+# H1 Header
+## H2 Header
+### H3 Header
+#### H4 Header
+##### H5 Header
+###### H6 Header
 
-## Welcome
+## Text Formatting
 
-People use GitHub to build some of the most advanced technologies in the world. Whether you’re visualizing data or building a new game, there’s a whole community and set of tools on GitHub that can help you do it even better. GitHub Skills’ “Introduction to GitHub” course guides you through everything you need to start contributing in less than an hour.
+**Bold text** can be created with double asterisks or __double underscores__.
 
-- **Who is this for**: New developers, new GitHub users, and students.
-- **What you'll learn**: We'll introduce repositories, branches, commits, and pull requests.
-- **What you'll build**: We'll make a short Markdown file you can use as your [profile README](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme).
-- **Prerequisites**: None. This course is a great introduction for your first day on GitHub.
-- **How long**: This course takes less than one hour to complete.
+*Italic text* can be created with single asterisks or _single underscores_.
 
-In this course, you will:
+***Bold and italic*** can be combined with triple asterisks.
 
-1. Create a branch
-2. Commit a file
-3. Open a pull request
-4. Merge your pull request
+~~Strikethrough~~ uses double tildes.
 
-### How to start this course
+You can combine them: **bold with _italic_ inside**.
 
-<!-- For start course, run in JavaScript:
-'https://github.com/new?' + new URLSearchParams({
-  template_owner: 'skills',
-  template_name: 'introduction-to-github',
-  owner: '@me',
-  name: 'skills-introduction-to-github',
-  description: 'My clone repository',
-  visibility: 'public',
-}).toString()
--->
+## Lists
 
-[![start-course](https://user-images.githubusercontent.com/1221423/235727646-4a590299-ffe5-480d-8cd5-8194ea184546.svg)](https://github.com/new?template_owner=skills&template_name=introduction-to-github&owner=%40me&name=skills-introduction-to-github&description=My+clone+repository&visibility=public)
+### Unordered Lists
 
-1. Right-click **Start course** and open the link in a new tab.
-2. In the new tab, most of the prompts will automatically fill in for you.
-   - For owner, choose your personal account or an organization to host the repository.
-   - We recommend creating a public repository, as private repositories will [use Actions minutes](https://docs.github.com/en/billing/managing-billing-for-github-actions/about-billing-for-github-actions).
-   - Scroll down and click the **Create repository** button at the bottom of the form.
-3. After your new repository is created, wait about 20 seconds, then refresh the page. Follow the step-by-step instructions in the new repository's README.
+- Item 1
+- Item 2
+  - Nested item 2.1
+  - Nested item 2.2
+    - Deeply nested item
+- Item 3
 
-<footer>
+### Ordered Lists
 
-<!--
-  <<< Author notes: Footer >>>
-  Add a link to get support, GitHub status page, code of conduct, license link.
--->
+1. First item
+2. Second item
+   1. Nested item 2.1
+   2. Nested item 2.2
+3. Third item
+
+### Mixed Lists
+
+1. Numbered item
+   - Bullet point
+   - Another bullet
+2. Another numbered item
+
+## Links and Images
+
+[GitHub](https://github.com) is a link.
+
+[Link with title](https://github.com "GitHub Homepage")
+
+![Alt text for image](https://via.placeholder.com/150 "Image title")
+
+Reference-style links: [reference link][ref]
+
+[ref]: https://github.com
+
+## Code Blocks
+
+Inline `code` uses backticks.
+
+```python
+# Python code block with syntax highlighting
+def hello_world():
+    print("Hello, World!")
+    return True
+```
+
+```javascript
+// JavaScript code block
+function reverseCase(text) {
+    return text.split('').map(c => {
+        if (c === c.toUpperCase()) {
+            return c.toLowerCase();
+        } else {
+            return c.toUpperCase();
+        }
+    }).join('');
+}
+```
+
+```bash
+# Bash commands
+echo "Hello from bash"
+ls -la
+```
+
+## Tables
+
+| Column 1 | Column 2 | Column 3 |
+|----------|----------|----------|
+| Row 1    | Data     | More     |
+| Row 2    | Data     | More     |
+
+| Left-aligned | Center-aligned | Right-aligned |
+|:-------------|:--------------:|--------------:|
+| Left         | Center         | Right         |
+| Text         | Text           | Text          |
+
+## Blockquotes
+
+> This is a blockquote.
+> It can span multiple lines.
+
+> Nested blockquotes:
+>> This is nested.
+>> It's indented further.
+
+> **Formatted text** in blockquotes works too!
+> - Lists
+> - Also work
+
+## Horizontal Rules
 
 ---
 
-Get help: [Post in our discussion board](https://github.com/orgs/skills/discussions/categories/introduction-to-github) &bull; [Review the GitHub status page](https://www.githubstatus.com/)
+___
 
-&copy; 2024 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+***
 
-</footer>
+## Task Lists
+
+- [x] Completed task
+- [x] Another completed task
+- [ ] Incomplete task
+- [ ] Another incomplete task
+  - [x] Nested complete task
+  - [ ] Nested incomplete task
+
+## Emoji
+
+:smile: :rocket: :heart: :+1: :tada:
+
+You can use emoji shortcodes or actual emoji: 😀 🚀 ❤️ 👍 🎉
+
+## Footnotes
+
+Here's a sentence with a footnote[^1].
+
+Another reference[^2].
+
+[^1]: This is the first footnote.
+[^2]: This is the second footnote with more detail.
+
+## Advanced Features
+
+### Definition Lists
+
+Term 1
+: Definition 1
+
+Term 2
+: Definition 2a
+: Definition 2b
+
+### Superscript and Subscript
+
+This is <sup>superscript</sup> and this is <sub>subscript</sub>.
+
+### HTML Elements
+
+You can use <kbd>Ctrl</kbd> + <kbd>C</kbd> for keyboard shortcuts.
+
+<details>
+<summary>Click to expand collapsible section</summary>
+
+This content is hidden until expanded!
+
+- Hidden item 1
+- Hidden item 2
+
+</details>
+
+### Mathematical Expressions
+
+Inline math: $E = mc^2$
+
+Block math:
+
+$$
+\sum_{i=1}^{n} i = \frac{n(n+1)}{2}
+$$
+
+### Diagrams (Mermaid)
+
+```mermaid
+graph TD;
+    A[Start] --> B{Decision};
+    B -->|Yes| C[Result 1];
+    B -->|No| D[Result 2];
+    C --> E[End];
+    D --> E;
+```
+
+### Highlight
+
+==Highlighted text== (may need specific markdown processors)
+
+### Alerts/Callouts (GitHub-style)
+
+> [!NOTE]
+> Useful information that users should know, even when skimming content.
+
+> [!TIP]
+> Helpful advice for doing things better or more easily.
+
+> [!IMPORTANT]
+> Key information users need to know to achieve their goal.
+
+> [!WARNING]
+> Urgent info that needs immediate user attention to avoid problems.
+
+> [!CAUTION]
+> Advises about risks or negative outcomes of certain actions.
+
+---
+
+## About This Repository
+
+This repository contains examples of:
+
+1. **README.md** - This file with markdown examples
+2. **recursion.py** - Python script with recursive vowel counting
+3. **test.html** - HTML interface for text case reversal
+
+Feel free to explore and modify these files!
